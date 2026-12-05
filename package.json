@@ -8,6 +8,7 @@
     "dev": "nodemon server.js",
     "train": "nodemon train.js",
     "traiin": "nodemon traiin.js",
+    "preparation": "nodemon preparation.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "kamoliddin",
