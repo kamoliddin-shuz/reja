@@ -12,7 +12,7 @@ mongodb.connect(
     useUnifiedTopology: true,
   },
   (err, client) => {
-    if (err) console.log("ERROR on connection MongoDB", err);
+    if (err) console.log("ERROR on connection MongoDB");
     else {
       console.log("MongoDB connection succeed");
       module.exports = client;

@@ -8,24 +8,47 @@
 // 'engineer' so'zi tarkibida 'e' harfi 3 marotaba takrorlanganligi uchun
 // 3 sonini qaytaradi
 
-function countLetter(letter, word) {
-  let count = 0;
+// function countLetter(letter, word) {
+//   let count = 0;
 
-  for (let i = 0; i < word.length; i++) {
-    if (word[i] === letter) {
-      count++;
+//   for (let i = 0; i < word.length; i++) {
+//     if (word[i] === letter) {
+//       count++;
+//     }
+//   }
+//   return count;
+// }
+
+// console.log(countLetter("e", "engineer"));
+
+
+
+
+
+
+// TASK B: 
+
+// Shunday function tuzing, u 1ta string parametrga ega bolsin, hamda osha stringda qatnashgan raqamlarni sonini bizga return qilsin.
+// MASALAN countDigits("ad2a54y79wet0sfgb9") 7ni return qiladi.
+
+function countDigits(str) {
+    let count = 0;
+
+    for (let i = 0; i < str.length; i++) {
+        if (str[i] >= "0" && str[i] <= "9") {
+            count++;
+        }
     }
-  }
-  return count;
+
+    return count;
 }
 
-console.log(countLetter("e", "engineer"));
+console.log(countDigits("ad2a54y79wet0sfgb9")); // 7
 
 
 
 
-
-
+ 
 
 /*
 
@@ -76,37 +99,37 @@ console.log("Passed here 1");
 
 /* 22. Asynchronous functionlarni qo'llash */
 /* Callback function  */
-console.log("Jack Ma's advice");
-const list = ["Be a good student", // 0-20
-"Choose a right boss and make a lot of mistakes", // 21-30
-"Work on yourself", // 31-40
-"Work on what you are good at", // 41-50
-"Invest in yourself", // 51-60
-"Enjoy your rest of your life", // 61
-];
+// console.log("Jack Ma's advice");
+// const list = ["Be a good student", // 0-20
+// "Choose a right boss and make a lot of mistakes", // 21-30
+// "Work on yourself", // 31-40
+// "Work on what you are good at", // 41-50
+// "Invest in yourself", // 51-60
+// "Enjoy your rest of your life", // 61
+// ];
 
-function giveMeAdvice(a, callback) {
-  if (typeof a !== "number") callback("Insert a number", null);
-  else if (a <= 20) callback(null, list[0]);
-  else if (a > 20 && a <= 30) callback(null, list[1]);
-  else if (a > 30 && a <= 40) callback(null, list[2]);
-  else if (a > 40 && a <= 50) callback(null, list[3]);
-  else if (a > 50 && a <= 60) callback(null, list[4]);
-  else {
-    setInterval(function () {
-      callback(null, list[5]);
-    }, 1000);
-  }
-}
+// function giveMeAdvice(a, callback) {
+//   if (typeof a !== "number") callback("Insert a number", null);
+//   else if (a <= 20) callback(null, list[0]);
+//   else if (a > 20 && a <= 30) callback(null, list[1]);
+//   else if (a > 30 && a <= 40) callback(null, list[2]);
+//   else if (a > 40 && a <= 50) callback(null, list[3]);
+//   else if (a > 50 && a <= 60) callback(null, list[4]);
+//   else {
+//     setInterval(function () {
+//       callback(null, list[5]);
+//     }, 1000);
+//   }
+// }
 
-console.log("Passed here 0");
-giveMeAdvice(70, (err, data) => {
-  if (err) console.log("ERROR:", err);
-  else {
-    console.log(data);
-  }
-});
-console.log("Passed here 1");
+// console.log("Passed here 0");
+// giveMeAdvice(70, (err, data) => {
+//   if (err) console.log("ERROR:", err);
+//   else {
+//     console.log(data);
+//   }
+// });
+// console.log("Passed here 1");
 
 /* ASYNC function */
 // async function giveMeAdvice(a) {

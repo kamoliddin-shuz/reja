@@ -1,0 +1,21 @@
+{
+    "name": "Jackson",
+    "profession":"Software Engineer",
+    "age": 22,
+    "residence": "South Korea",
+    "address": "South Korea, Seoul",
+    "languages": ["English", "Korean", "Uzbek", "Tajik", "Russian"],
+    "skills": ["JavaScript", "Node.js", "HTML", "CSS", "Python"],
+    "extra_skills": ["Bootstrap, Materialize", "Styling, SASS", "Django, Flask", "GIT Knowledge"],
+    "work_place": "MIT company",
+    "service_desc": "Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet sint. Velit officia consequat duis enim velit mollit. lorem ipsum",
+    "about_me": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "city": "Seoul",
+    "Title": ["Flower", "Seedlings", "Gardener", "Old", "New"],
+    "flower_desc": ["What is a Flower?", "What is a Seedling?", "Who is a Gardener?"],
+    "flower_name": ["Rose", "Tulip", "Sunflower", "Daffodil", "Poppy", "Bluebell", "Snowdrop", "Cherry", "Blossom"],
+    "flower_price": ["$10", "$15", "$20", "$25", "$30", "$35", "$40", "$45", "$50"],
+    "famous_words": ["World is Beautiful with Flowers"],
+    "famous_name": ["Steve Jobs"],
+    "freelance": "False"
+}
