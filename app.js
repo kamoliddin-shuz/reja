@@ -5,6 +5,7 @@ const app = express();
 
 // MongoDB chaqirish
 const db = require("./server").db();
+const mongoDB = require("mongoDB");
 
 // 1: Kirish code
 app.use(express.static("public"));
@@ -25,6 +26,16 @@ app.post("/create-item", (req, res) => {
         console.log(data.ops);
     res.json(data.ops[0]);
   });
+});
+
+app.post("/delete-item", (req, res) => {
+  const id = req.body.id;
+  db.collection("plans").deleteOne(
+    { _id: new mongoDB.ObjectID(id) },
+    function (err, data) {
+      res.json({state: "success"});
+    }
+  );
 });
 
 app.get("/", function (req, res) {
