@@ -1,3 +1,5 @@
+// const { response } = require("../app");
+
 console.log("FrontEnd JS ishga tushdi");
 
 function itemTemplate(item) {
@@ -8,12 +10,12 @@ function itemTemplate(item) {
       <button
         data-id="${item._id}"
         class="edit-me btn btn-secondary btn-sm mr-1">
-        Ozgartirish
+        O'zgartirish
       </button>
       <button
         data-id="${item._id}"
         class="delete-me btn btn-danger btn-sm">
-        Ochirish
+        O'chirish
       </button>
     </div>
   </li>`;
@@ -24,7 +26,7 @@ let createField = document.getElementById("create-field");
 document.getElementById("create-form").addEventListener("submit", function (e) {
   e.preventDefault();
 
-    axios
+    axios 
     .post("/create-item", { reja: createField.value })
     .then((response) => {
       document
@@ -54,8 +56,37 @@ document.addEventListener("click", function (e) {
         });
     }
   }
-    // edit oper
-    if(e.target.classList.contains("edit-me")) {
-        alert("Siz edit tugmasini bosdingiz");
+      // edit oper
+  if (e.target.classList.contains("edit-me")) {
+    let userInput = prompt(
+      "O'zgartirish kiriting",
+      e.target.parentElement.parentElement.querySelector(".item-text").innerHTML
+    );
+    if (userInput) {
+      axios
+        .post("/edit-item", {
+          id: e.target.getAttribute("data-id"),
+          new_input: userInput,
+        })
+        .then((response) => {
+          console.log(response.data);
+          e.target.parentElement.parentElement.querySelector(
+            ".item-text"
+          ).innerHTML = userInput;
+        })
+        .catch((err) => {
+          console.log("Iltimos qaytadan harakat qiling!");
+        });
     }
+  }
 });
+
+document.getElementById("clean-all").addEventListener("click", function () {
+  axios.post("/delete-all", { delete_all: true }).then((response) => {
+    alert(response.data.state);
+    document.location.reload();
+  });
+});
+
+
+ 

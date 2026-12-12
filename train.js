@@ -23,7 +23,7 @@ class Shop {
     console.log(message);
     return message;
   }
-
+ 
   sotish(mahsulot, soni) {
     const time = this.getTime();
     if (this[mahsulot] === undefined) {
@@ -49,7 +49,7 @@ class Shop {
   }
 }
 
-// Tekshirish:
+// Tekshirish: 
 const shop = new Shop(4, 5, 2);
 shop.qoldiq();
 shop.sotish("non", 3);
