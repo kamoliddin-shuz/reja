@@ -1,22 +1,40 @@
+// TASK F:
+
+// Yagona string argumentga ega findDoublers nomli function tuzing
+// Agar stringda bittadan ortiq bir xil harflar ishtirok etgan bo'lsa
+// true yokida false natija qaytarsin.
+
+// MASALAN: findDoublers("hello"); natija true qaytadi. Sababi ikki marotaba takrorlangan 'll' harfi mavjud!
+
+function findDoublers(str) {
+  return new Set(str).size !== str.length;
+}
+
+// Tekshirish:
+console.log(findDoublers("hello"));     // true ('l' harfi 2 marta qatnashgan)
+console.log(findDoublers("world"));     // false (barcha harflar har xil)
+console.log(findDoublers("fantastic")); // true ('a' va 't' harflari 2 martadan qatnashgan)
+
+
 // TASK D : 
 
 // Shunday function tuzing, u 2ta string parametr ega bolsin, hamda agar har ikkala string bir hil harflardan iborat bolsa true aks holda false qaytarsin
 
 // MASALAN checkContent("mitgroup", "gmtiprou") return qiladi true;
 
-function checkContent(str1, str2) {
-  if (str1.length !== str2.length) {
-    return false;
-  }
-  const sorted1 = str1.split("").sort().join("");
-  const sorted2 = str2.split("").sort().join("");
-  return sorted1 === sorted2;
-}
+// function checkContent(str1, str2) {
+//   if (str1.length !== str2.length) {
+//     return false;
+//   }
+//   const sorted1 = str1.split("").sort().join("");
+//   const sorted2 = str2.split("").sort().join("");
+//   return sorted1 === sorted2;
+// }
 
-// Tekshirish:
-console.log(checkContent("mitgroup", "gmtiprou")); // true
-console.log(checkContent("mitgroup", "mitgrou"));  // false
-console.log(checkContent("hello", "world"));       // false
+// // Tekshirish:
+// console.log(checkContent("mitgroup", "gmtiprou")); // true
+// console.log(checkContent("mitgroup", "mitgrou"));  // false
+// console.log(checkContent("hello", "world"));       // false
 
 
 // MITASK-C 
